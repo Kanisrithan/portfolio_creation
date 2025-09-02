@@ -1,0 +1,13 @@
+// Add a subtle scroll animation for headings and cards
+document.addEventListener("DOMContentLoaded", () => {
+  const animateElements = document.querySelectorAll('.serif-heading, .project-card');
+  animateElements.forEach((el, idx) => {
+    el.style.opacity = 0;
+    el.style.transform = "translateY(30px)";
+    setTimeout(() => {
+      el.style.transition = "opacity 0.8s cubic-bezier(.56,.09,.92,.57), transform 0.8s";
+      el.style.opacity = 1;
+      el.style.transform = "translateY(0)";
+    }, 200 + idx * 150);
+  });
+});

@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Merriweather:wght@400;700&display=swap');
+
+body {
+  font-family: 'Merriweather', serif;
+  background: #f8f6f2;
+  color: #3d2c29;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 3rem 1rem 2rem 1rem;
+  background: #ece5da;
+}
+
+.serif-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 0.2rem;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  font-family: 'Merriweather', serif;
+  font-size: 1.2rem;
+  color: #86675f;
+  margin-top: 0;
+}
+
+main {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: #fffdf8;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(61,44,41,0.09);
+}
+
+.serif-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 0.7rem;
+  color: #7d5a50;
+}
+
+.about p,
+.contact p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.projects {
+  margin: 2.5rem 0;
+}
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+
+.project-card {
+  background: #f4ece6;
+  border-radius: 8px;
+  padding: 1.3rem;
+  box-shadow: 0 2px 8px rgba(125,90,80,0.07);
+  transition: box-shadow 0.2s;
+}
+
+.project-card:hover {
+  box-shadow: 0 4px 16px rgba(125,90,80,0.15);
+}
+
+.serif-card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: #3d2c29;
+  margin-bottom: 0.3rem;
+}
+
+.project-card p {
+  font-size: 1rem;
+  color: #54403b;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #ece5da;
+  font-size: 1rem;
+  color: #86675f;
+  margin-top: 3rem;
+}
+
+a {
+  color: #7d5a50;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #3d2c29;
+}
